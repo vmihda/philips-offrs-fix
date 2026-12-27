@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.offrsfix">
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <uses-feature android:name="android.software.leanback" android:required="false"/>
+    <queries><package android:name="org.droidtv.tv.tptvservice"/></queries>
+    <application android:label="OffRS Fix" android:allowBackup="false" android:directBootAware="true">
+        <receiver android:name=".BootReceiver" android:exported="true" android:directBootAware="true">
+            <intent-filter android:priority="999">
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <service android:name=".FixService" android:exported="false" android:directBootAware="true"/>
+        <activity android:name=".StartActivity" android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay"/>
+    </application>
+</manifest>
