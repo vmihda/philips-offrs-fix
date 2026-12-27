@@ -43,7 +43,7 @@ The app has no screen, no internet permission and no access to your data. It doe
 
 ## Install
 
-You need a computer with `adb`, and USB or network debugging enabled on the TV.
+You need a computer with `adb`, and USB or network debugging enabled on the TV. Download `offrs-fix.apk` from the [latest release](https://github.com/vmihda/philips-offrs-fix/releases/latest).
 
 ```
 adb connect TV_IP:5555
