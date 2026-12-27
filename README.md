@@ -30,6 +30,8 @@ If the message appears after about 12 hours of viewing without a finished refres
 
 A power cut does not always trigger this. It depends on whether the flag is set before or after the screen goes off. Two power cuts in a row without switching the TV on in between make it much more likely.
 
+To check another TV model step by step, see [REPRODUCE.md](REPRODUCE.md). Reports about other models are welcome in the issues, including models that are not affected.
+
 ## What the app does
 
 The app starts at boot and works for 6 minutes. The TV runs its 30-day check during the first 5 minutes.
